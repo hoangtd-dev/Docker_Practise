@@ -1,0 +1,19 @@
+services:
+  frontend:
+    image: alpine
+    command: sleep 3600
+    networks: [public]
+
+  backend:
+    image: alpine
+    command: sleep 3600
+    networks: [public, private]
+  
+  database:
+    image: alpine
+    command: sleep 3600
+    networks: [private]
+
+networks:
+  public:
+  private:
